@@ -30,4 +30,4 @@ You can modify a query thanks to the following modifiers:
 IEverything everything = new Everything()
 IQuery query = everything.Search().Files;
 ```
-[Next](Nexturl)
+[[Previous|Core]] [[Next|Queryable]]
