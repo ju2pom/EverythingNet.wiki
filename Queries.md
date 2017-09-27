@@ -8,14 +8,26 @@ IQuery query = everything.Search()
 ```
 As you can see in code above you get a IQuery object by calling `everything.Search()` method.
 From this object you can then get access to specific search queries with the following properties:
-* INameQueryable Name { get; }
-* ISizeQueryable Size { get; }
-* IDateQueryable CreationDate { get; }
-* IDateQueryable ModificationDate { get; }
-* IDateQueryable AccessDate { get; }
-* IDateQueryable RunDate { get; }
-* IMusicQueryable Music { get; }
-* IFileQueryable File { get; }
-* IImageQueryable Image { get; }
+* `Name`: returns a `INameQueryable`
+* `Size`: returns a `ISizeQueryable`
+* `CreationDate`: returns a `IDateQueryable`
+* `ModificationDate`: returns a `IDateQueryable`
+* `AccessDate`: returns a `IDateQueryable`
+* `RunDate`: returns a `IDateQueryable`
+* `Music`: returns a `IMusicQueryable`
+* `File`: returns a `IFileQueryable`
+* `Image`: returns a `IImageQueryable`
 
+## Modifiers
+
+You can modify a query thanks to the following modifiers:
+* `Not`: returns a `IQuery` that simply negate the query current query
+* `Files`: returns a `IQuery` that search for files only
+* `Folders`: returns a `IQuery` that search for folders only
+* `NoSubFolder`: returns a `IQuery` do not search into subfolders
+
+```csharp
+IEverything everything = new Everything()
+IQuery query = everything.Search().Files;
+```
 [Next](Nexturl)
