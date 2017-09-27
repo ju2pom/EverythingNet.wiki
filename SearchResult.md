@@ -26,3 +26,5 @@ foreach(ISearchResult result in results)
 * `Modified`: result last modification date
 * `Accessed`: result last access date
 * `Executed`: result last execution date
+
+[[Previous|Queryable]]
