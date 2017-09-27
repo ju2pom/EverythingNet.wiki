@@ -21,6 +21,6 @@ everything.MatchWholeWord = false;
 
 `Everything` class works like a state machine which means that you can change the properties above just before calling `Everything.Search()`.
 
-[Next](next)
+[[Home|Home]] [[Next|Query]]
 
 
