@@ -17,3 +17,6 @@ EverythingNet exposes a fluent API that ease access to specific search functions
 
 ## Documentation
 
+* [[Core classes|Core]]
+* [[Query|Query]]
+* [[Queryable|Queryable]]
