@@ -31,11 +31,32 @@ As soon as you get an IDateQueryable object you can define how you want to filte
 
 ```csharp
 var everything = new Everything();
-IDateQueryable queryable = everything.Search().ModificationDate;
+IDateQueryable queryable = everything
+  .Search()
+  .ModificationDate
+  .Equal(DateTime.Now.Date);
 ```
 
 ```csharp
 var everything = new Everything();
-IDateQueryable queryable = everything.Search().ModificationDate;
+IDateQueryable queryable = everything
+  .Search()
+  .CreationDate
+  .Equal(Dates.Yesterday);
 ```
 
+```csharp
+var everything = new Everything();
+IDateQueryable queryable = everything
+  .Search()
+  .AccessDate
+  .Before(Dates.ThisWeek);
+```
+
+```csharp
+var everything = new Everything();
+IDateQueryable queryable = everything
+  .Search()
+  .ModificationDate
+  .Between(Dates.ThisMay, Dates.ThisJune);
+```
