@@ -50,3 +50,5 @@ I hope it's obvious for everybody, but the purpose of the query above is to find
 * [IMusicQueryable]()
 * [IFileQueryable]()
 * [IImageQueryable]()
+***
+[[<< Previous|Query]] | [[Next >>|NameQueryable]]
