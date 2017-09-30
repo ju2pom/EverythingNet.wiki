@@ -43,3 +43,5 @@ var results = everything.Search()
   .Name
   .Extensions(new [] {"cs", "csproj", "xaml"});
 ```
+***
+[[<< Previous|Queryable]] | [[Next >>|SizeQueryable]]
