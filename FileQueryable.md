@@ -40,3 +40,5 @@ var results = everything.Search()
   .File
   .Document("main");
 ```
+***
+[[<< Previous|MusicQueryable]] | [[Next >>|ImageQueryable]]
