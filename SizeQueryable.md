@@ -82,3 +82,5 @@ var results = everything.Search()
   .Size
   .Between(100, SizeUnit.Kb, 100, SizeUnit.Mb);
 ```
+***
+[[<< Previous|NameQueryable]] | [[Next >>|DateQueryable]]
