@@ -31,3 +31,5 @@ var results = everything.Search()
   .Image
   .Height(768);
 ```
+***
+[[<< Previous|Queryable]] | [[Next >>|SearchResult]]
