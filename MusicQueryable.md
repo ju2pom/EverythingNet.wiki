@@ -50,3 +50,5 @@ var results = everything
   .Music
   .Track(1);
 ```
+***
+[[<< Previous|DateQueryable]] | [[Next >>|FileQueryable]]
