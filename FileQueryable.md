@@ -31,7 +31,7 @@ var results = everything.Search()
 var everything = new Everything();
 var results = everything.Search()
   .File
-  .Parent("c:\windows");
+  .Parent(@"c:\windows");
 ```
 
 ```csharp
