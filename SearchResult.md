@@ -27,4 +27,4 @@ foreach(ISearchResult result in results)
 * `Accessed`: result last access date
 * `Executed`: result last execution date
 
-[[Previous|Queryable]]|[[Next|SizeQueryable]]
+[[<< Previous |Queryable]]|[[ Next >>|SizeQueryable]]
