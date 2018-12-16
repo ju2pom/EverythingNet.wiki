@@ -1,4 +1,4 @@
-# EverythingNet ![](http://www.voidtools.com/forum/styles/prosilver/theme/images/site_logo.gif)
+# EverythingNet ![](media/site_logo.gif)
 
 ## Check demo app
 
